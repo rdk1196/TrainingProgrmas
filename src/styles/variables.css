@@ -1,0 +1,18 @@
+:root{
+    --color-background:#F4F6F8;
+    --color-card-red:linear-gradient(180deg, #E24A5B, #B81F3A);
+    --color-card-blue:linear-gradient(180deg, #2F6EDB, #1B3E8A);
+    --color-card-green:linear-gradient(180deg, #2F9E78, #1E6F54);
+    --color-title-h1:#2D3748;
+
+    --color-button:#1F5FBF;
+    --color-button-hover: #174a96;
+
+    --input-height: 54px;
+
+    --container-width: 1400px;
+    /*--container-padding-x = горизонт внутр отступы , чтобы при уменьшение ширины экрана контент не слипался с краями */
+    --container-padding: 20px;
+
+    --transition-duration: 0.2s;
+}
